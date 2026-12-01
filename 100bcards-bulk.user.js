@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         1000亿分之一 · 批量开包
 // @namespace    https://100bcards.com/
-// @version      1.3.1
+// @version      1.3.2
+// @author       jimmyzzt
 // @description  十连、自动开包、批次预览与三槽存档管理。
 // @match        https://100bcards.com/*
 // @match        https://www.100bcards.com/*
