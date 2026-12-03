@@ -1,5 +1,10 @@
 # 100B Cards Bulk Opener
 
+**[下载离线版 HTML / Download offline HTML](https://github.com/Jimmyzzt/100bcards-bulk/blob/main/1000%E4%BA%BF%E5%88%86%E4%B9%8B%E4%B8%80_%E8%87%AA%E5%8A%A8%E5%BC%80%E5%8C%85.html)**
+
+点击 GitHub 文件页的 **Download raw file** 下载 HTML，然后直接用浏览器打开。  
+Click **Download raw file** on GitHub, then open the downloaded HTML in your browser.
+
 1000亿分之一 批量开包
 
 [安装脚本 / Install userscript](https://raw.githubusercontent.com/Jimmyzzt/100bcards-bulk/main/100bcards-bulk.user.js)
